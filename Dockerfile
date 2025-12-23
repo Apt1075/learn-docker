@@ -8,5 +8,5 @@ RUN npm ci --legacy-peer-deps
 
 COPY . .
 
-EXPOSE 5000
+EXPOSE 8000
 ENTRYPOINT ["node", "server.js"]
